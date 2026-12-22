@@ -16,8 +16,8 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border:1px solid
 <p>GobletApps（以下「当方」）は、アプリ「Wine Scene Note」における利用者の情報を、次のとおり扱います。</p><h2>アプリが扱う情報</h2>
 <ul><li>ボトルや場所の写真、テイスティングの記録、イベントの情報、友人の名前など、利用者が入力した内容</li><li>現在地と、写真に含まれる撮影場所・日時</li><li>利用者が登録したGoogle GeminiのAPIキー</li><li>購読の状態（決済情報はApple・Googleが扱い、当方は受け取りません）</li></ul>
 <p>記録は利用者の端末に保存し、当方のサーバーには送信しません。端末の設定により、OSのバックアップに含まれる場合があります。</p>
-<h2 id="external">外部に送る情報</h2>
-<table><tr><th>送信先</th><th>送る情報</th><th>目的</th></tr><tr><td>Google（Gemini API。必要に応じてGoogle検索を含む）</td><td>写真、ボトルの情報、テイスティングの記録、場所の名前、人数、メモ</td><td>ラベルの解析、ノートの作成などのAI機能。同意した場合に、利用者のAPIキーで送ります</td></tr><tr><td>Overpass API（OpenStreetMap）</td><td>位置情報</td><td>周辺の店などの検索</td></tr><tr><td>Apple・Googleの地図・位置情報サービス</td><td>位置情報、検索する言葉</td><td>地名の表示、地図・検索の利用</td></tr><tr><td>Google（ML Kit、Androidのみ）</td><td>利用状況や性能に関する診断情報</td><td>文字認識機能の提供と改善。写真の認識は端末内で行います</td></tr></table>
+<h2 id="external">利用者情報の外部送信</h2>
+<table><tr><th>送信先</th><th>送る情報</th><th>目的</th></tr><tr><td>Google（Gemini API。必要に応じてGoogle検索を含む）</td><td>写真、ボトルの情報、テイスティングの記録、場所の名前、人数、メモ</td><td>ラベルの解析、ノートの作成などのAI機能。同意した場合に、利用者のAPIキーで送ります</td></tr><tr><td>Apple・Googleの地図・位置情報サービス</td><td>位置情報、検索する言葉</td><td>地名の表示、地図・検索の利用</td></tr><tr><td>Google（ML Kit、Androidのみ）</td><td>利用状況や性能に関する診断情報</td><td>文字認識機能の提供と改善。写真の認識は端末内で行います</td></tr></table>
 <p>送信先での扱いは、各社のプライバシーポリシーと利用条件によります。Gemini APIを無料枠で使う場合、送った内容がGoogleの製品改善に使われ、人が確認することがあります。当方は、広告や行動追跡のために情報を利用しません。</p>
 <h2>管理と削除</h2>
 <p>記録はアプリ内で削除できます。アプリを削除すると、端末内のデータも削除されます（利用者が書き出したファイルや、OSのバックアップは残ります）。カメラ、写真、位置情報の許可は、端末の設定で変更できます。</p>
